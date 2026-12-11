@@ -85,7 +85,7 @@ function result(){
  const s={com:0,col:0,aff:0,bao:0,app:0};ans.forEach(a=>s[a]++);
  const ord=Object.keys(s).sort((a,b)=>s[b]-s[a]||ans.lastIndexOf(b)-ans.lastIndexOf(a));const r=L[ord[0]],r2=L[ord[1]];
  txt=`Coucou Léoni ! J'ai fait le test des 5 leviers 🪩\nMon levier n°1 : ${r.n} ${r.e}\nMon levier n°2 : ${r2.n} ${r2.e}`;
- app.innerHTML=`<div class="res"><div class="lab">Ton levier n°1</div><div class="em">${r.e}</div><h2>${r.n}</h2><p>${r.t}</p><h3>Pour l'activer dès cette semaine</h3><ol>${r.a.map(a=>`<li>${a}</li>`).join('')}</ol><h3>Ton profil complet</h3><div class="sc">${ord.map((k,j)=>`<div class="${j?'':'top'}"><b>${L[k].n}</b><span><i style="width:${s[k]/Q.length*100}%"></i></span></div>`).join('')}</div>
+ app.innerHTML=`<div class="res"><div class="lab">Ton levier n°1</div><div class="em">${r.e}</div><h2>${r.n}</h2><p>${r.t}</p><h3>Ton profil complet</h3><div class="sc">${ord.map((k,j)=>`<div class="${j?'':'top'}"><b>${L[k].n}</b><span><i style="width:${s[k]/Q.length*100}%"></i></span></div>`).join('')}</div>
  <h3 style="margin-top:26px">Envoie ton résultat à Léoni</h3><p style="margin:0 0 14px;font-size:14px;color:var(--s)">Je te dis en DM comment l'activer concrètement pour TON business. 💞</p>
  <button class="btn o" onclick="send()">Envoyer ma réponse à Léoni 💬</button>
  <div class="hint">Le bouton « Envoyer » copie ton résultat et ouvre la conv Insta avec @leoni.bizbar : t'as plus qu'à coller.</div>
